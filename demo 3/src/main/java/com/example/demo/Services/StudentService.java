@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 
 import com.example.demo.Modal.Student;
 import com.example.demo.Repository.StudentRepository;
-
+//kowsika
 @Service
 public class StudentService {
 //student service
