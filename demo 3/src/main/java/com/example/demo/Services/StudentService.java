@@ -10,7 +10,7 @@ import com.example.demo.Repository.StudentRepository;
 
 @Service
 public class StudentService {
-
+//student service
     private final StudentRepository studentRepo;
 
     public StudentService(StudentRepository studentRepo) {
